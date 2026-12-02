@@ -1,0 +1,24 @@
+name: vintage_bands
+description: Vintage Bands spectrum analyzer
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  fftea: ^1.5.0+1
+  flutter:
+    sdk: flutter
+
+  material_ui: any
+  record: ^7.2.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
